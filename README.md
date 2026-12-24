@@ -24,3 +24,5 @@ bank = pd.read_csv("https://raw.githubusercontent.com/ceferra/edm-bank-data/main
 | `bureau_score` | points in the solvency report: the higher, the safer |
 | `reminders_sent` | payment reminders sent to the customer |
 | `default` | 1 if the loan was not repaid, 0 if it was |
+
+The files `final1_NN.bin` and `final2_NN.bin`, two for each bank, are for the two challenges of the course. They have new applications, also invented, and they are encrypted: the notebook of each challenge opens them with the key that the teacher gives in the defence.
