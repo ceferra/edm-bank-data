@@ -4,7 +4,7 @@ Data for the practical sessions of *Evaluation, Deployment and Monitoring of Mod
 
 **The banks and their customers are invented.** A program wrote every row, and none of them describes a real person.
 
-There is one file for each bank, with about 36,000 consumer loans that customers asked for between January 2024 and December 2025. `bank_00.csv` is the bank of the examples that we see together in class. `bank_01.csv` to `bank_16.csv` are the banks of the students, one for each pair.
+There is one file for each bank, with about 36,000 consumer loans that customers asked for between January 2024 and December 2025. `bank_00.csv` is the bank of the examples that we see together in class. `bank_01.csv` to `bank_16.csv` are the banks of the students, one for each pair in a practical group.
 
 ```python
 import pandas as pd
@@ -25,4 +25,4 @@ bank = pd.read_csv("https://raw.githubusercontent.com/ceferra/edm-bank-data/main
 | `reminders_sent` | payment reminders sent to the customer |
 | `default` | 1 if the loan was not repaid, 0 if it was |
 
-The files `final1_NN.bin` and `final2_NN.bin`, two for each bank, are for the two challenges of the course. They have new applications, also invented, and they are encrypted: the notebook of each challenge opens them with the key that the teacher gives in the defence.
+The files `final1_GNN.bin` and `final2_GNN.bin` are for the two challenges of the course: `final1_A07.bin`, for example, is the one of challenge 1 for bank 7 in group A. They have new applications, also invented, and they are encrypted: the notebook of each challenge opens them with the key that the teacher gives in the defence. `final1_00.bin` and `final2_00.bin` are for rehearsing it.
